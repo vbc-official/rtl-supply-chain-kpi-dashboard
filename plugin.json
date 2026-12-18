@@ -1,0 +1,17 @@
+{
+  "name": "rtl-supply-chain-kpi-dashboard",
+  "displayName": "Thiết kế bộ KPI vận hành kho và chuỗi cung ứng (OTIF, Fill Rate, DOH)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/rtl-supply-chain-kpi-dashboard",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế bộ KPI vận hành kho và chuỗi cung ứng (OTIF, Fill Rate, DOH) - Xây dựng hệ thống chỉ số đo lường hiệu suất (KPI Dashboard) toàn diện | AI Skill Bán lẻ & Chuỗi cung ứng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill rtl-supply-chain-kpi-dashboard cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho rtl-supply-chain-kpi-dashboard"
+  ]
+}
